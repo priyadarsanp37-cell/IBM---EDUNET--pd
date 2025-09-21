@@ -1,0 +1,108 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Cart</title>
+      <link rel="stylesheet" href="style2.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css" integrity="sha512-2SwdPD6INVrV/lHTZbO2nodKhrnDdJK9/kg2XD1r9uGqPo1cUbujc+IYdlYdEErWNu69gVcYgdxlmVmzTWnetw==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+       <link rel="icon" href="pdp.jpg">
+
+</head>
+<body style="background-image: url(product.bg.jpg);">
+     <nav>
+        <a href="index2.html" class="logoo" style="color: black;">PD KADAI</a>
+
+        <a href="index.html"><div class="logooo" ></div></a>
+        <a href="cart.html" class="carticoon">
+           <h1><i class="fa-solid fa-cart-shopping" style="color: black;"></i></h1> 
+            <span class="cart-item-count" style="background-color: bisque; text-align: center; border-radius: 75%;"> </span>
+        </a>
+    </nav>
+
+<div class="cart">
+    <div class="cart-header">
+        <span>Products</span>
+           <span>Price</span>
+              <span>Quantity</span>
+                 <span>Total</span>
+                    <span>Remove</span>
+                    </div>
+         <div class="cart-items">
+           <!--<div class="cart-item">
+                <div class="product">
+                    <img src="images/product1_green_1.jpg">
+                    <div class="item-detail">
+                        <p>Men Casual Round Neck T-Shirt</p>
+                        <div class="size-color-box">
+                            <span class="size">L</span>
+                            <span class="color">Green</span>
+                        </div>
+                    </div>
+                </div>
+                <span class="price">$100</span>
+                <div class="quantity"><input type="number" value="1" min="1"></div>
+                <span class="total-price">$100</span>
+                <button class="Remove"><i class="fa-solid fa-xmark"></i></button>
+         
+               
+                
+              </div>-->
+</div>       
+
+<div class="cart-total">
+<h3>Cart Total</h3>
+<p>Subtotal <span class="subtotal">$0</span></p>
+<p>Delivery Fee <span>Free</span></p>
+<p>Grand Total <span class="grand-total">$0</span></p>
+<a href="index.html"><button class="btn" >Proceed to Checkout </button></a>
+
+
+
+</div>
+                      
+</div>
+
+
+<button class="chatbot-toggler">
+      <span class="material-symbols-rounded"><h2>pdbot</h2></span>
+      <span class="material-symbols-outlined">
+        <i class="fa-solid fa-x"></i>
+      </span>
+    </button>
+    <div class="chatbot">
+      <header>
+        <h2>pdbot</h2>
+        <span class="close-btn material-symbols-outlined">close</span>
+      </header>
+      <ul class="chatbox">
+        <li class="chat incoming">
+          <span class="material-symbols-outlined">
+            <i class="fa-solid fa-robot"></i>
+          </span>
+          <p>Hi 👋<br />I am PD bot(Priyadarsan's Bot.)</p>
+        </li>
+      </ul>
+      <div class="chat-input" inputmode="textarea">
+        <textarea placeholder="Enter a message..." type="text" spellcheck="false" >  </textarea>
+        <span id="send-btn" class="material-symbols-rounded">
+            SEND
+        </span>
+      </div>
+    </div>
+
+
+
+
+
+
+
+
+
+
+
+
+<script src="products.js"></script>
+<script src="index2.js"></script>
+</body>
+</html>
